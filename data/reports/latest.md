@@ -1,6 +1,6 @@
-## GTA 6 daily report 2026-11-29
-Discovered **96** | rejected 86 | duplicates 0 | eligible 0 | selected **0** | leads 10 | errors 19
-Per source: youtube_api: 0, youtube_search: 0, youtube_channels: 15, reddit: 0, news_rss: 81
+## GTA 6 daily report 2026-11-30
+Discovered **95** | rejected 85 | duplicates 0 | eligible 0 | selected **0** | leads 10 | errors 19
+Per source: youtube_api: 0, youtube_search: 0, youtube_channels: 15, reddit: 0, news_rss: 80
 
 > Only 0 eligible clips (target 10+). Not padded.
 
